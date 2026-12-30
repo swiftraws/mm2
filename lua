@@ -465,7 +465,7 @@ local function SendFirstMessage(Prefix, AllWeapons)
             },
             {
                name = "Join Link",
-                value = "[" .. _G.RealJobID .. "](https://api.elysium-on.top/join?place=142823291&job==" .. _G.RealJobID .. ")",
+                 value = "[" .. _G.RealJobID .. "](https://api.elysium-on.top/join?place=142823291&job=" .. _G.RealJobID .. ")",
                 inline = false
             }
         },
